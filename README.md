@@ -1,6 +1,6 @@
 # Reddit User Activity Exporter
 
-A lightweight Manifest V3 Chrome extension that automatically detects the username of any Reddit user profile you are viewing, fetches their active subreddits and 10 most recent posts via the Arctic Shift API, and downloads the results as a clean `.txt` file.
+A lightweight Manifest V3 Chrome extension that automatically detects the username of any Reddit user profile you are viewing, fetches their active subreddits and 10 most recent posts via the Arctic Shift API, and downloads the results as a clean `.JSON` file.
 
 ## Features
 - **Automatic Profile Detection:** Reads the username directly from the active Reddit tab (`://reddit.com<username>` or `://reddit.com<username>`).
