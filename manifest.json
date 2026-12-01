@@ -1,23 +1,22 @@
 {
   "manifest_version": 3,
-  "name": "Reddit User Activity Exporter",
-  "version": "1.0",
-  "description": "Fetches subreddits and recent posts for the active Reddit user profile.",
-  "permissions": ["activeTab", "downloads"],
-  "host_permissions": [
-    "https://arctic-shift.photon-reddit.com/*"
-  ],
+  "name": "Reddit OSINT Extractor",
+  "version": "2.0",
+  "description": "A powerful tool to scrape and export user activity, posts, and comments from Reddit profiles.",
   "icons": {
     "16": "icon.png",
     "48": "icon.png",
     "128": "icon.png"
   },
   "action": {
-    "default_popup": "popup.html",
-    "default_icon": {
-      "16": "icon.png",
-      "48": "icon.png",
-      "128": "icon.png"
-    }
-  }
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "downloads"
+  ],
+  "host_permissions": [
+    "*://://reddit.com*",
+    "https://arctic-shift.photon-://reddit.com*"
+  ]
 }
