@@ -6,7 +6,7 @@ A lightweight Manifest V3 Chrome extension that automatically detects the userna
 - **Automatic Profile Detection:** Reads the username directly from the active Reddit tab (`://reddit.com<username>` or `://reddit.com<username>`).
 - **Subreddit Discovery:** Scans the user's recent posts and comments to compile an alphabetical list of subreddits they participate in.
 - **Recent Post Export:** Fetches the user's 10 latest posts, including UTC timestamps, subreddit names, titles, URLs, and post body text (`selftext`).
-- **One-Click `.JSON` Download:** Formats all retrieved activity and saves it directly to your browser's Downloads folder as `<username>_reddit_activity.txt`.
+- **One-Click `.JSON` Download:** Formats all retrieved activity and saves it directly to your browser's Downloads folder as `<username>_reddit_activity.JSON`.
 
 ## Project Structure
 ```text
