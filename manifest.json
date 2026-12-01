@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Reddit User Activity Exporter",
+  "version": "1.0",
+  "description": "Fetches subreddits and recent posts for the active Reddit user profile.",
+  "permissions": ["activeTab", "downloads"],
+  "host_permissions": [
+    "https://arctic-shift.photon-reddit.com/*"
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  }
+}
